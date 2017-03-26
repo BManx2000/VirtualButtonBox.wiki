@@ -29,7 +29,7 @@ The grey portion of the window is the panel preview, which shows what the curren
 ### Profile Settings Screen
 ![Profile Settings Screen](https://github.com/BManx2000/VirtualButtonBox/blob/master/Documentation%20Images/profile_settings.png)
 
-* Hide Pointer (DCS): Used to hide the built-in laser or ball pointer when using the DCS world glove model mods. This is explained more on the DCS World wiki page.
+* Hide Pointer (DCS): Used to hide the built-in laser or ball pointer when using the DCS world glove model mods. This is explained more on the [[DCS World page|Special Considerations for DCS World]].
 * Pointer Alpha: Controls how transparent the laser or ball pointer is. 1 is opaque and 0 is fully transparent.
 * Controller Alpha: Controls how transparent the controller position indicator oval is.
 
@@ -46,7 +46,7 @@ IMPORTANT: A maximum of 32 (I think) SteamVR overlays can exist at once. In a pr
 * Grid Width, Grid Height: Buttons in a panel are arranged in a grid. This controls the number of squares in the grid.
 * Lock Position: Check this box to prevent accidentally moving the panel in VR.
 * X, Y, Z: Controls the position of the center of the panel. Positions are relative to the HMD seated position. X is right, Y is up, and Z is forward. You would normally use the in-VR panel movement by pressing the grip button, rather than editing these values directly.
-* Pitch, Yaw, Roll: Controls the orientation of the panel. Again you would normally not edit these manually. See the blender guide for information on how to edit these values.
+* Pitch, Yaw, Roll: Controls the orientation of the panel. Again you would normally not edit these manually. See [[the blender guide|Using Blender to help create profiles for DCS World aircraft]] for information on how to edit these values.
 * Alpha: Controls the transparency of the panel. 1 is fully opaque and 0 is fully transparent. Setting the alpha to 0 disables rendering of the panel and does not consume a SteamVR overlay slot.
 * Outline: When checked, adds a black outline to everything in the panel.
 * Border: When checked, adds a white border around the panel.
@@ -54,7 +54,7 @@ IMPORTANT: A maximum of 32 (I think) SteamVR overlays can exist at once. In a pr
 ### Panel reference buttons
 ![Panel reference buttons](https://github.com/BManx2000/VirtualButtonBox/blob/master/Documentation%20Images/reference_buttons.png)
 
-* Reference Image: Adds an image to the panel preview. This is used to precisely position buttons relative to an in-game button panel. See the blender guide for more information.
+* Reference Image: Adds an image to the panel preview. This is used to precisely position buttons relative to an in-game button panel. See [[the blender guide|Using Blender to help create profiles for DCS World aircraft]] for more information.
 * Clear Reference: Removes the reference image.
 * Toggle Grid: Turns the grid lines on or off.
 
