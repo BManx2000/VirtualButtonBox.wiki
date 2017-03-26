@@ -11,7 +11,7 @@ There are two pointer modes, Ball and Laser. In Ball mode, there is a white ball
 
 ### Menu Button
 Press and hold the menu button to bring up the profile selection panel. Point at the desired profile and release the menu button to select it.  
-In addition to the profiles, there are two other buttons in this panel: Reset Seated Position and Toggle Laser Mode. You select these the same way to select a profile. Reset Seated Position resets the origin to your current head position (the same thing as selecting this option in the SteamVR controller menu). Toggle Laser Mode changes between Ball and Laser pointer modes.
+In addition to the profiles, there are two other buttons in this panel: Reset Seated Position and Toggle Laser Mode. You select these the same way you select a profile. Reset Seated Position resets the origin to your current head position (the same thing as selecting this option in the SteamVR controller menu). Toggle Laser Mode changes between Ball and Laser pointer modes.
 
 ### Trigger
 Press the trigger to activate a button. Press and hold the trigger to operate a rotary.
