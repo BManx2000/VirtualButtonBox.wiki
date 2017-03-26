@@ -16,3 +16,4 @@ DCS World requires some extra preparation, see the documentation for more.
 * [[Using Virtual Button Box]]
 * [[Installing and Sharing Profiles]]
 * [[Special Considerations for DCS World]]
+* [[Using Blender to help create profiles for DCS World aircraft]]
