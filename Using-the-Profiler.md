@@ -44,7 +44,7 @@ IMPORTANT: A maximum of 32 (I think) SteamVR overlays can exist at once. In a pr
 
 * Width, Height: Controls the size of the panel as it appears in VR, in meters.
 * Grid Width, Grid Height: Buttons in a panel are arranged in a grid. This controls the number of squares in the grid.
-* Lock Position: Checking this box to prevent accidentally moving the panel in VR using the grip button.
+* Lock Position: Check this box to prevent accidentally moving the panel in VR using the grip button.
 * X, Y, Z: Controls the position of the center of the panel. Positions are relative to the HMD seated position. X is right, Y is up, and Z is forward. You would normally use the in-VR panel movement by pressing the grip button, rather than editing these values directly.
 * Pitch, Yaw, Roll: Controls the orientation of the panel. Again you would normally not edit these manually. See the blender guide for information on how to edit these values.
 * Alpha: Controls the transparency of the panel. 1 is fully opaque and 0 is fully transparent. Setting the alpha to 0 disables rendering of the panel and does not consume a SteamVR overlay slot.
