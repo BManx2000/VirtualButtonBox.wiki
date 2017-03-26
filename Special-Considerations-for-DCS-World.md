@@ -1,0 +1,13 @@
+# DCS World
+
+## Glove Replacement Models
+Currently, there is a bug in DCS World when running in the Vive. It renders at a slightly wrong field of view, which causes the SteamVR overlays to not line up exactly with the DCS graphics.
+
+To mitigate this problem, I use the workaround of disabling the built-in pointer, and instead using modified versions of the glove models that appear in DCS when using the Vive controllers.
+
+There are 3 mods included: One for laser mode, one for ball mode, and one that just removes the gloves entirely. Install one of these mods into DCS using JSGME.
+
+Also, any profiles for DCS should have the option "Hide Pointer (DCS)" checked in the profiler.
+
+## Installing the A-10C Profile
+Virtual Button Box comes with a profile for DCS A-10C. To install it, copy the folder named "A-10C" into "Documents\Virtual Button Box". You also need to install the DCS keyboard bindings to "Saved Games\DCS\Config\Input\A-10C\keyboard\Keyboard.diff.lua". If you have any custom keyboard bindings, back them up before doing this and add them back later.
