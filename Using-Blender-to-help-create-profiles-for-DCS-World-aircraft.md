@@ -26,6 +26,6 @@ To find the orientation of a panel, use the following procedure:
 6. In the profiler, for Pitch, enter minus the X angle from Blender. For Yaw, enter minus the Z angle from Blender. For Roll, enter minus the Y value from Blender.
 
 ## Creating Reference Images
-To create a reference image for use in the profiler, rotate the model so that your desired button panel is parallel to one of the primary planes. Press Alt+B to define a clipping region around the panel to exclude unwanted geometry. Align the view to the panel and take a screenshot.
+To create a reference image for use in the profiler, rotate the model so that your desired button panel is parallel to one of the cardinal planes. Press Alt+B to define a clipping region around the panel to exclude unwanted geometry. Align the view to the panel and take a screenshot.
 
 While the panel is aligned to a plane is also a good time to measure the width and height of the panel.
