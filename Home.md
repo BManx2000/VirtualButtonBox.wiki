@@ -15,3 +15,4 @@ DCS World requires some extra preparation, see the documentation for more.
 * [[Using the Profiler]]
 * [[Using Virtual Button Box]]
 * [[Installing and Sharing Profiles]]
+* [[Special Considerations for DCS World]]
