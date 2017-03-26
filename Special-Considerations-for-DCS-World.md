@@ -9,5 +9,10 @@ There are 3 mods included: One for laser mode, one for ball mode, and one that j
 
 Also, any profiles for DCS should have the option "Hide Pointer (DCS)" checked in the profiler.
 
+## Head Position
+Virtual Button Box can't tell if you've moved the camera away from the default position in DCS. Therefore, don't use the DCS camera position controls but instead use "Reset Seated Position".
+
+Also, for the A-10C, the default camera position is nonzero and must be reset to zero. Edit "Saved Games\DCS\Config\View\SnapViews.lua", find the "A-10C" line, the find the line "[13] = {--default view" below this. Change the numbers for x_trans, y_trans, and z_trans to 0.
+
 ## Installing the A-10C Profile
 Virtual Button Box comes with a profile for DCS A-10C. To install it, copy the folder named "A-10C" into "Documents\Virtual Button Box". You also need to install the DCS keyboard bindings to "Saved Games\DCS\Config\Input\A-10C\keyboard\Keyboard.diff.lua". If you have any custom keyboard bindings, back them up before doing this and add them back later.
